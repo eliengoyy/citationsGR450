@@ -3,7 +3,7 @@ nav#panel{
 	background: #FFF9;
 	max-width: max-content;
 	position: fixed;
-	top: 1rem;
+	bottom: 1rem;
 	left: 1rem;
 	display: flex;
 }
